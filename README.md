@@ -514,15 +514,7 @@ To contribute:
 
 Refer to the repository's license information before using, modifying, or redistributing this project.
 
-## 👨‍💻 Author
 
-**Aayush Shukla**
-
-- GitHub: [@AayushShukla23](https://github.com/AayushShukla23)
-- Project: [RealEyes](https://github.com/AayushShukla23/Real_Eyes)
-- Live Demo: [realeyes-frontend.vercel.app](https://realeyes-frontend.vercel.app/)
-
----
 
 <p align="center">
   <strong>REAL EYES — Making Digital Media More Trustworthy.</strong>
